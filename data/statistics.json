@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:09:13.680876-05:00",
+  "generated_at": "2026-12-29T10:47:25.240296-05:00",
   "timezone": "America/New_York (ET)",
   "account": {
     "name": "Donald Trump",
@@ -7,8 +7,8 @@
     "platform_label": "Truth Social"
   },
   "history_days": 90,
-  "total_days_collected": 160,
-  "total_posts": 3892,
+  "total_days_collected": 161,
+  "total_posts": 3896,
   "baseline": {
     "avg_day": 22.855555555555554,
     "avg_week": 159.98888888888888,
@@ -18,64 +18,24 @@
   },
   "summary": {
     "12h": {
-      "current": 2,
-      "baseline": 13.411111111111111,
-      "pct": -85.08699254349628
+      "current": 4,
+      "baseline": 8.222222222222221,
+      "pct": -51.35135135135135
     },
     "24h": {
-      "current": 0,
-      "baseline": 1.4222222222222223,
+      "current": 4,
+      "baseline": 7.433333333333334,
       "full_day_baseline": 22.855555555555554,
-      "pct": -100.0
+      "pct": -46.18834080717489
     },
     "7d": {
-      "current": 77,
+      "current": 80,
       "baseline": 159.98888888888888,
-      "pct": -51.87165775401069
+      "pct": -49.99652753663448
     }
   },
   "series": {
     "1h": [
-      {
-        "current": 0,
-        "baseline": 0.02,
-        "label": "03:00 AM ET"
-      },
-      {
-        "current": 0,
-        "baseline": 0.03,
-        "label": "04:00 AM ET"
-      },
-      {
-        "current": 0,
-        "baseline": 0.11,
-        "label": "05:00 AM ET"
-      },
-      {
-        "current": 0,
-        "baseline": 0.48,
-        "label": "06:00 AM ET"
-      },
-      {
-        "current": 0,
-        "baseline": 1.62,
-        "label": "07:00 AM ET"
-      },
-      {
-        "current": 1,
-        "baseline": 2.1,
-        "label": "08:00 AM ET"
-      },
-      {
-        "current": 0,
-        "baseline": 0.74,
-        "label": "09:00 AM ET"
-      },
-      {
-        "current": 0,
-        "baseline": 1.3,
-        "label": "10:00 AM ET"
-      },
       {
         "current": 1,
         "baseline": 0.69,
@@ -153,252 +113,292 @@
       },
       {
         "current": 0,
-        "baseline": 0.22,
+        "baseline": 0.28,
         "label": "02:00 AM ET"
+      },
+      {
+        "current": 0,
+        "baseline": 0.02,
+        "label": "03:00 AM ET"
+      },
+      {
+        "current": 0,
+        "baseline": 0.03,
+        "label": "04:00 AM ET"
+      },
+      {
+        "current": 0,
+        "baseline": 0.11,
+        "label": "05:00 AM ET"
+      },
+      {
+        "current": 0,
+        "baseline": 0.48,
+        "label": "06:00 AM ET"
+      },
+      {
+        "current": 2,
+        "baseline": 1.62,
+        "label": "07:00 AM ET"
+      },
+      {
+        "current": 0,
+        "baseline": 2.1,
+        "label": "08:00 AM ET"
+      },
+      {
+        "current": 2,
+        "baseline": 0.74,
+        "label": "09:00 AM ET"
+      },
+      {
+        "current": 0,
+        "baseline": 0.84,
+        "label": "10:00 AM ET"
       }
     ],
     "6h": [
       {
         "current": 0,
-        "baseline": 4.83,
-        "label": "03:00 AM ET"
-      },
-      {
-        "current": 1,
-        "baseline": 6.74,
-        "label": "09:00 AM ET"
+        "baseline": 7.97,
+        "label": "11:00 AM ET"
       },
       {
         "current": 5,
-        "baseline": 8.98,
-        "label": "03:00 PM ET"
+        "baseline": 7.07,
+        "label": "05:00 PM ET"
       },
       {
         "current": 0,
-        "baseline": 3.64,
-        "label": "09:00 PM ET"
+        "baseline": 2.14,
+        "label": "11:00 PM ET"
       },
       {
         "current": 1,
-        "baseline": 4.66,
-        "label": "03:00 AM ET"
+        "baseline": 6.84,
+        "label": "05:00 AM ET"
       },
       {
         "current": 0,
-        "baseline": 6.74,
-        "label": "09:00 AM ET"
+        "baseline": 7.89,
+        "label": "11:00 AM ET"
       },
       {
         "current": 1,
-        "baseline": 8.94,
-        "label": "03:00 PM ET"
+        "baseline": 7.11,
+        "label": "05:00 PM ET"
       },
       {
         "current": 0,
-        "baseline": 3.64,
-        "label": "09:00 PM ET"
+        "baseline": 2.14,
+        "label": "11:00 PM ET"
       },
       {
-        "current": 1,
-        "baseline": 4.63,
-        "label": "03:00 AM ET"
+        "current": 3,
+        "baseline": 6.82,
+        "label": "05:00 AM ET"
       },
       {
-        "current": 7,
-        "baseline": 6.71,
-        "label": "09:00 AM ET"
+        "current": 5,
+        "baseline": 7.86,
+        "label": "11:00 AM ET"
       },
       {
         "current": 2,
-        "baseline": 8.74,
-        "label": "03:00 PM ET"
+        "baseline": 6.9,
+        "label": "05:00 PM ET"
       },
       {
         "current": 0,
-        "baseline": 3.59,
-        "label": "09:00 PM ET"
+        "baseline": 2.1,
+        "label": "11:00 PM ET"
       },
       {
         "current": 0,
-        "baseline": 4.49,
-        "label": "03:00 AM ET"
+        "baseline": 6.51,
+        "label": "05:00 AM ET"
       },
       {
         "current": 0,
-        "baseline": 6.56,
-        "label": "09:00 AM ET"
-      },
-      {
-        "current": 0,
-        "baseline": 8.49,
-        "label": "03:00 PM ET"
+        "baseline": 7.86,
+        "label": "11:00 AM ET"
       },
       {
         "current": 1,
-        "baseline": 3.59,
-        "label": "09:00 PM ET"
+        "baseline": 6.66,
+        "label": "05:00 PM ET"
       },
       {
         "current": 0,
-        "baseline": 4.48,
-        "label": "03:00 AM ET"
+        "baseline": 2.1,
+        "label": "11:00 PM ET"
+      },
+      {
+        "current": 0,
+        "baseline": 6.47,
+        "label": "05:00 AM ET"
+      },
+      {
+        "current": 6,
+        "baseline": 7.73,
+        "label": "11:00 AM ET"
+      },
+      {
+        "current": 1,
+        "baseline": 6.56,
+        "label": "05:00 PM ET"
+      },
+      {
+        "current": 14,
+        "baseline": 2.02,
+        "label": "11:00 PM ET"
+      },
+      {
+        "current": 1,
+        "baseline": 6.36,
+        "label": "05:00 AM ET"
+      },
+      {
+        "current": 3,
+        "baseline": 7.8,
+        "label": "11:00 AM ET"
+      },
+      {
+        "current": 1,
+        "baseline": 6.54,
+        "label": "05:00 PM ET"
+      },
+      {
+        "current": 0,
+        "baseline": 2.17,
+        "label": "11:00 PM ET"
       },
       {
         "current": 4,
-        "baseline": 6.5,
-        "label": "09:00 AM ET"
-      },
-      {
-        "current": 2,
-        "baseline": 8.29,
-        "label": "03:00 PM ET"
-      },
-      {
-        "current": 15,
-        "baseline": 3.51,
-        "label": "09:00 PM ET"
-      },
-      {
-        "current": 1,
-        "baseline": 4.37,
-        "label": "03:00 AM ET"
-      },
-      {
-        "current": 2,
-        "baseline": 6.54,
-        "label": "09:00 AM ET"
-      },
-      {
-        "current": 2,
-        "baseline": 8.3,
-        "label": "03:00 PM ET"
-      },
-      {
-        "current": 0,
-        "baseline": 3.6,
-        "label": "09:00 PM ET"
+        "baseline": 5.9,
+        "label": "05:00 AM ET"
       }
     ],
     "12h": [
       {
-        "current": 10,
-        "baseline": 11.67,
-        "label": "03:00 AM ET"
-      },
-      {
         "current": 1,
-        "baseline": 12.27,
-        "label": "03:00 PM ET"
-      },
-      {
-        "current": 10,
-        "baseline": 11.56,
-        "label": "03:00 AM ET"
-      },
-      {
-        "current": 0,
-        "baseline": 12.21,
-        "label": "03:00 PM ET"
-      },
-      {
-        "current": 1,
-        "baseline": 11.62,
-        "label": "03:00 AM ET"
-      },
-      {
-        "current": 12,
-        "baseline": 12.2,
-        "label": "03:00 PM ET"
-      },
-      {
-        "current": 8,
-        "baseline": 11.59,
-        "label": "03:00 AM ET"
-      },
-      {
-        "current": 19,
-        "baseline": 12.21,
-        "label": "03:00 PM ET"
-      },
-      {
-        "current": 2,
-        "baseline": 11.57,
-        "label": "03:00 AM ET"
+        "baseline": 14.83,
+        "label": "11:00 AM ET"
       },
       {
         "current": 5,
-        "baseline": 12.37,
-        "label": "03:00 PM ET"
+        "baseline": 9.19,
+        "label": "11:00 PM ET"
+      },
+      {
+        "current": 5,
+        "baseline": 14.59,
+        "label": "11:00 AM ET"
+      },
+      {
+        "current": 1,
+        "baseline": 9.23,
+        "label": "11:00 PM ET"
+      },
+      {
+        "current": 11,
+        "baseline": 14.6,
+        "label": "11:00 AM ET"
+      },
+      {
+        "current": 5,
+        "baseline": 9.2,
+        "label": "11:00 PM ET"
+      },
+      {
+        "current": 14,
+        "baseline": 14.64,
+        "label": "11:00 AM ET"
+      },
+      {
+        "current": 10,
+        "baseline": 9.17,
+        "label": "11:00 PM ET"
+      },
+      {
+        "current": 6,
+        "baseline": 14.7,
+        "label": "11:00 AM ET"
+      },
+      {
+        "current": 1,
+        "baseline": 9.23,
+        "label": "11:00 PM ET"
+      },
+      {
+        "current": 30,
+        "baseline": 14.76,
+        "label": "11:00 AM ET"
+      },
+      {
+        "current": 2,
+        "baseline": 9.16,
+        "label": "11:00 PM ET"
+      },
+      {
+        "current": 5,
+        "baseline": 15.03,
+        "label": "11:00 AM ET"
+      },
+      {
+        "current": 1,
+        "baseline": 8.99,
+        "label": "11:00 PM ET"
+      },
+      {
+        "current": 1,
+        "baseline": 15,
+        "label": "11:00 AM ET"
       },
       {
         "current": 3,
-        "baseline": 11.58,
-        "label": "03:00 AM ET"
+        "baseline": 8.97,
+        "label": "11:00 PM ET"
       },
       {
-        "current": 29,
-        "baseline": 12.36,
-        "label": "03:00 PM ET"
-      },
-      {
-        "current": 1,
-        "baseline": 11.58,
-        "label": "03:00 AM ET"
-      },
-      {
-        "current": 5,
-        "baseline": 12.62,
-        "label": "03:00 PM ET"
-      },
-      {
-        "current": 1,
-        "baseline": 11.4,
-        "label": "03:00 AM ET"
-      },
-      {
-        "current": 1,
-        "baseline": 12.59,
-        "label": "03:00 PM ET"
-      },
-      {
-        "current": 8,
-        "baseline": 11.34,
-        "label": "03:00 AM ET"
-      },
-      {
-        "current": 2,
-        "baseline": 12.33,
-        "label": "03:00 PM ET"
+        "current": 7,
+        "baseline": 14.76,
+        "label": "11:00 AM ET"
       },
       {
         "current": 0,
-        "baseline": 11.04,
-        "label": "03:00 AM ET"
+        "baseline": 8.61,
+        "label": "11:00 PM ET"
       },
       {
         "current": 1,
-        "baseline": 12.08,
-        "label": "03:00 PM ET"
+        "baseline": 14.51,
+        "label": "11:00 AM ET"
+      },
+      {
+        "current": 0,
+        "baseline": 8.57,
+        "label": "11:00 PM ET"
+      },
+      {
+        "current": 7,
+        "baseline": 14.29,
+        "label": "11:00 AM ET"
+      },
+      {
+        "current": 15,
+        "baseline": 8.38,
+        "label": "11:00 PM ET"
       },
       {
         "current": 4,
-        "baseline": 10.98,
-        "label": "03:00 AM ET"
+        "baseline": 14.34,
+        "label": "11:00 AM ET"
       },
       {
-        "current": 17,
-        "baseline": 11.8,
-        "label": "03:00 PM ET"
-      },
-      {
-        "current": 3,
-        "baseline": 10.91,
-        "label": "03:00 AM ET"
-      },
-      {
-        "current": 2,
-        "baseline": 11.9,
-        "label": "03:00 PM ET"
+        "current": 4,
+        "baseline": 8.07,
+        "label": "11:00 PM ET"
       }
     ],
     "24h": [
@@ -548,8 +548,8 @@
         "label": "Dec 28"
       },
       {
-        "current": 0,
-        "baseline": 1.42,
+        "current": 4,
+        "baseline": 7.43,
         "label": "Dec 29"
       }
     ],
@@ -565,8 +565,8 @@
         "label": "Dec 28"
       },
       {
-        "current": 0,
-        "baseline": 1.42,
+        "current": 4,
+        "baseline": 7.43,
         "label": "Dec 29"
       }
     ],
@@ -602,8 +602,8 @@
         "label": "Dec 28"
       },
       {
-        "current": 0,
-        "baseline": 1.42,
+        "current": 4,
+        "baseline": 7.43,
         "label": "Dec 29"
       }
     ],
@@ -754,8 +754,8 @@
         "label": "Dec 28"
       },
       {
-        "current": 0,
-        "baseline": 1.42,
+        "current": 4,
+        "baseline": 7.43,
         "label": "Dec 29"
       }
     ],
@@ -906,8 +906,8 @@
         "label": "Dec 26"
       },
       {
-        "current": 0,
-        "baseline": 47.13,
+        "current": 4,
+        "baseline": 53.14,
         "label": "Dec 29"
       }
     ]
@@ -917,28 +917,10 @@
       "label": "LOW ACTIVITY",
       "level": "low",
       "window": "Last 12h",
-      "current": 2,
-      "low": 6.7,
-      "high": 20.1,
-      "pct": -85.08699254349628
-    },
-    {
-      "label": "LOW ACTIVITY",
-      "level": "low",
-      "window": "Today (so far)",
-      "current": 0,
-      "low": 0.7,
-      "high": 2.1,
-      "pct": -100.0
-    },
-    {
-      "label": "LOW ACTIVITY",
-      "level": "low",
-      "window": "Last 7d",
-      "current": 77,
-      "low": 80.0,
-      "high": 240.0,
-      "pct": -51.87165775401069
+      "current": 4,
+      "low": 4.1,
+      "high": 12.3,
+      "pct": -51.35135135135135
     }
   ]
 }
